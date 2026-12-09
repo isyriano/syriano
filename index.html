@@ -101,6 +101,24 @@ body.is-dragging .service.visible:not(.dragging):hover{transform:none}
 @keyframes bktw{0%,100%{transform:scale(1) rotate(0);opacity:1}50%{transform:scale(.72) rotate(20deg);opacity:.7}}
 @keyframes bkglow{50%{opacity:.55}}
 @media(prefers-reduced-motion:reduce){.seal-book,.bk-star,.bk-glow{animation:none}}
+
+/* Prevent the default blue tap highlight on touch devices */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a,
+[role="button"] {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Keep a clear focus indicator for keyboard navigation */
+:focus-visible {
+  outline: 2px solid #d8c58b;
+  outline-offset: 4px;
+}
+
 </style>
 </head>
 <body>
